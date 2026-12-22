@@ -15,3 +15,4 @@ Check this list before choosing a photo for any new post.
 - WAHAT AL KARAMA 1.jpg, WAHAT AL KARAMA 3.jpg (Rifat Yakan)
 - Intrepid Maven 25 2 Long Bay (8863476).jpg, Intrepid Maven 25 2 MOUT Training (8873784).jpg
 - Dubai - Creek – Floating Bridge und Al Maktoum Bridge (Edgar El), not published
+- 2026-12-22 winter begins: Wikimedia Commons "Sunrise on the Jebel Jais Mountain on a Chilly Winter Morning" (Clintonrebeiro, CC BY-SA 4.0)
